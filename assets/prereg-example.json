@@ -1,0 +1,17 @@
+{
+  "title": "合成退化序列剩余有效时长预测（示例）",
+  "baseline": "linear_extrapolation",
+  "seeds": [0, 1, 2, 3, 4],
+  "metrics": [
+    {"name": "RMSE", "direction": "lower", "primary": true},
+    {"name": "MAE", "direction": "lower", "primary": false}
+  ],
+  "stopping_rule": "固定 50 epoch；早停只看验证集 RMSE，patience=10",
+  "decision_rule": "RMSE 配对差值均值 < 0 且 5 个 seed 中至少 4 个为负",
+  "forbidden": [
+    "用测试集选择 epoch/模型/超参数",
+    "在全量数据上 fit 预处理器",
+    "只报告最好 seed",
+    "看到结果后修改主指标或判定规则"
+  ]
+}

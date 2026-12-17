@@ -1,0 +1,6 @@
+{
+  "title": "合成回归结果汇总测试用预注册",
+  "baseline": "Persistence",
+  "seeds": [0, 1, 2, 3, 4],
+  "metrics": ["RMSE", "MAE"]
+}
