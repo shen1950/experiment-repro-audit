@@ -14,7 +14,8 @@
 | 玻尔安装位置 | `~/.bohrium/skills/experiment-repro-audit/` |
 | 公开仓库 | https://github.com/shen1950/experiment-repro-audit （public，MIT，默认分支 `main`） |
 | 初始提交 | `91fc0bb` feat: add experiment-repro-audit skill for ML experiment rigor auditing（20 个文件） |
-| 远端 HEAD | 以 GitHub API 核对：`main` 指向 `91fc0bb`，SKILL.md 读回首行 `---`、`name: experiment-repro-audit`；本 STATUS 提交在初始提交之后追加 |
+| 后续提交 | `50b8850` docs: add STATUS…；`fb1ecd1` chore: sync workspace hygiene baseline after final sweep |
+| 远端 HEAD | `main` 指向 `fb1ecd1`（与本地一致）；已通过 GitHub API 核对仓库 public、默认分支 main、license MIT，及初始提交时 SKILL.md 远端内容读回 |
 
 ## 完成内容
 
